@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baitul Quran Nibras – Pesantren Qur'anic Leadership Professional</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+maroon: { 50:'#fdf2f2', 100:'#fce4e4', 200:'#f9cccc', 300:'#f29999', 400:'#e56666', 500:'#9C2A2A', 600:'#8a2525', 700:'#6B1D1D', 800:'#4a1414', 900:'#2d0c0c' },
+gold: { 50:'#fefce8', 100:'#fef9c3', 200:'#fef08a', 300:'#fde047', 400:'#E8B923', 500:'#d4a519', 600:'#b88d14', 700:'#8a6a0f', 800:'#5c470a', 900:'#2e2305' },
+cream: { 50:'#fdfaf5', 100:'#f8f1e9', 200:'#f0e3d2', 300:'#e5d0b5' }
+},
+fontFamily: {
+sans: ['Inter', 'sans-serif'],
+serif: ['Playfair Display', 'serif']
+}
+}
+}
+}
+</script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal.active { opacity: 1; transform: translateY(0); }
+.reveal-left { opacity: 0; transform: translateX(-40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal-left.active { opacity: 1; transform: translateX(0); }
+.reveal-right { opacity: 0; transform: translateX(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal-right.active { opacity: 1; transform: translateX(0); }
+.reveal-scale { opacity: 0; transform: scale(0.9); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+.reveal-scale.active { opacity: 1; transform: scale(1); }
+.stagger-1 { transition-delay: 0.1s; }
+.stagger-2 { transition-delay: 0.2s; }
+.stagger-3 { transition-delay: 0.3s; }
+.stagger-4 { transition-delay: 0.4s; }
+
+.hero-bg {
+background-image: url('https://z-cdn-media.chatglm.cn/files/9d604f7e-a74c-484c-9834-ac7b5324c6f9.jpg?auth_key=1876434958-b63ac8a04d4d495e8696b47c4a9073c2-0-febc6768eeac25575fae62759415b694');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+.hero-bg { background-attachment: scroll; }
+}
+
+.gold-gradient { background: linear-gradient(135deg, #E8B923, #d4a519, #fde047, #E8B923); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.maroon-gradient { background: linear-gradient(135deg, #9C2A2A, #6B1D1D); }
+
+.card-hover { transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+.card-hover:hover { transform: translateY(-8px); box-shadow: 0 25px 50px -12px rgba(156,42,42,0.15); }
+
+.gallery-item { position: relative; overflow: hidden; }
+.gallery-item img { transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+.gallery-item:hover img { transform: scale(1.08); }
+.gallery-caption {
+position: absolute; bottom: 0; left: 0; right: 0;
+padding: 2.5rem 1.25rem 1.25rem;
+background: linear-gradient(to top, rgba(107,29,29,0.92) 0%, rgba(156,42,42,0.7) 50%, transparent 100%);
+transform: translateY(100%);
+transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.gallery-item:hover .gallery-caption {
+transform: translateY(0);
+}
+.gallery-caption h4 {
+background: linear-gradient(90deg, #fef9c3, #E8B923, #fef08a);
+-webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+
+.btn-gold {
+background: linear-gradient(135deg, #E8B923, #d4a519);
+transition: all 0.3s ease;
+box-shadow: 0 4px 15px rgba(232,185,35,0.3);
+}
+.btn-gold:hover {
+box-shadow: 0 8px 30px rgba(232,185,35,0.5);
+transform: translateY(-2px);
+}
+
+.btn-maroon {
+background: linear-gradient(135deg, #9C2A2A, #6B1D1D);
+transition: all 0.3s ease;
+box-shadow: 0 4px 15px rgba(156,42,42,0.3);
+}
+.btn-maroon:hover {
+box-shadow: 0 8px 30px rgba(156,42,42,0.5);
+transform: translateY(-2px);
+}
+
+.islamic-pattern {
+background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C2A2A' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.nav-scrolled {
+background: rgba(248,241,233,0.95) !important;
+backdrop-filter: blur(20px) !important;
+box-shadow: 0 4px 30px rgba(156,42,42,0.08) !important;
+}
+
+.pulse-wa {
+animation: pulse-wa 2s infinite;
+}
+@keyframes pulse-wa {
+0%, 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+50% { box-shadow: 0 0 0 12px rgba(37,211,102,0); }
+}
+
+.ornament-line {
+width: 80px;
+height: 3px;
+background: linear-gradient(90deg, transparent, #E8B923, transparent);
+}
+
+.floating { animation: floating 3s ease-in-out infinite; }
+@keyframes floating {
+0%, 100% { transform: translateY(0); }
+50% { transform: translateY(-10px); }
+}
+
+.counter { font-variant-numeric: tabular-nums; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f8f1e9; }
+::-webkit-scrollbar-thumb { background: #9C2A2A; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #6B1D1D; }
+
+.mobile-menu {
+transform: translateX(100%);
+transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.mobile-menu.open { transform: translateX(0); }
+
+.divider-islamic {
+display: flex; align-items: center; gap: 16px; justify-content: center;
+}
+.divider-islamic::before, .divider-islamic::after {
+content: ''; width: 60px; height: 1px;
+background: linear-gradient(90deg, transparent, #E8B923);
+}
+.divider-islamic::after {
+background: linear-gradient(90deg, #E8B923, transparent);
+}
+
+@media (max-width: 640px) {
+.gallery-caption {
+padding: 2rem 1rem 0.875rem;
+}
+}
+</style>
+</head>
+<body class="font-sans text-gray-800 bg-cream-100 islamic-pattern">
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500" style="background: transparent;">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-24 sm:h-28">
+<!-- Logos -->
+<div class="flex items-center gap-3 sm:gap-5">
+<a href="#" class="flex-shrink-0">
+<img src="https://z-cdn-media.chatglm.cn/files/291fd255-0b3c-4981-bacb-d63309cd5e68.png?auth_key=1876494518-54b6c94615f74dbbbdc2e4f316f10305-0-1ec82416bf8acca4b423e61882ad5341" alt="Logo BQN" class="h-16 sm:h-20 w-auto object-contain">
+</a>
+<div class="w-px h-10 sm:h-14 bg-white/30 nav-divider-line" id="nav-divider"></div>
+<a href="#" class="flex-shrink-0 hidden sm:block">
+<img src="https://z-cdn-media.chatglm.cn/files/4b81957d-744a-4d5d-a41f-0a0a609bd92a.png?auth_key=1876494518-5ac2f91431b24d718cde9ffa8c4a2382-0-b91ecc6f40316c8fbc38d0f475bcd415" alt="Logo BQ Care" class="h-14 sm:h-18 w-auto object-contain">
+</a>
+</div>
+
+<!-- Desktop Menu -->
+<div class="hidden lg:flex items-center gap-8">
+<a href="#home" class="nav-link text-white hover:text-gold-400 transition-colors text-sm font-medium tracking-wide">Home</a>
+<a href="#program" class="nav-link text-white hover:text-gold-400 transition-colors text-sm font-medium tracking-wide">Program</a>
+<a href="#galeri" class="nav-link text-white hover:text-gold-400 transition-colors text-sm font-medium tracking-wide">Galeri</a>
+<a href="#donasi" class="nav-link text-white hover:text-gold-400 transition-colors text-sm font-medium tracking-wide">Donasi</a>
+<a href="#pendaftaran" class="btn-gold text-maroon-700 font-semibold text-sm px-6 py-2.5 rounded-full inline-block">Daftar</a>
+</div>
+
+<!-- Mobile Menu Button -->
+<button id="menu-toggle" class="lg:hidden text-white p-2" aria-label="Menu">
+<iconify-icon icon="lucide:menu" width="28" id="menu-icon"></iconify-icon>
+</button>
+</div>
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="mobile-menu fixed inset-y-0 right-0 w-80 max-w-full bg-white z-[60] shadow-2xl">
+<div class="p-6">
+<div class="flex items-center justify-between mb-10">
+<img src="https://z-cdn-media.chatglm.cn/files/291fd255-0b3c-4981-bacb-d63309cd5e68.png?auth_key=1876494518-54b6c94615f74dbbbdc2e4f316f10305-0-1ec82416bf8acca4b423e61882ad5341" alt="Logo BQN" class="h-14 w-auto">
+<button id="menu-close" class="p-2 text-maroon-500 hover:text-maroon-700">
+<iconify-icon icon="lucide:x" width="24"></iconify-icon>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-maroon-700 hover:bg-maroon-50 font-medium transition-colors">Home</a>
+<a href="#program" class="mobile-link block px-4 py-3 rounded-xl text-maroon-700 hover:bg-maroon-50 font-medium transition-colors">Program</a>
+<a href="#galeri" class="mobile-link block px-4 py-3 rounded-xl text-maroon-700 hover:bg-maroon-50 font-medium transition-colors">Galeri</a>
+<a href="#donasi" class="mobile-link block px-4 py-3 rounded-xl text-maroon-700 hover:bg-maroon-50 font-medium transition-colors">Donasi</a>
+<a href="#pendaftaran" class="mobile-link btn-gold text-maroon-700 font-semibold text-center px-6 py-3 rounded-full mt-4">Daftar Sekarang</a>
+</div>
+<div class="mt-8 pt-6 border-t border-gray-100">
+<img src="https://z-cdn-media.chatglm.cn/files/4b81957d-744a-4d5d-a41f-0a0a609bd92a.png?auth_key=1876494518-5ac2f91431b24d718cde9ffa8c4a2382-0-b91ecc6f40316c8fbc38d0f475bcd415" alt="Logo BQ Care" class="h-12 w-auto">
+</div>
+</div>
+</div>
+<div id="menu-overlay" class="fixed inset-0 bg-black/40 z-[55] hidden opacity-0 transition-opacity duration-300"></div>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="home" class="hero-bg relative min-h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-maroon-900/80 via-maroon-700/70 to-maroon-900/85"></div>
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent opacity-60"></div>
+
+<div class="absolute top-20 left-10 opacity-10 floating">
+<iconify-icon icon="lucide:star" width="60" class="text-gold-400"></iconify-icon>
+</div>
+<div class="absolute bottom-32 right-16 opacity-10 floating" style="animation-delay: 1s;">
+<iconify-icon icon="lucide:star" width="40" class="text-gold-400"></iconify-icon>
+</div>
+
+<div class="relative z-10 text-center px-4 sm:px-6 max-w-4xl mx-auto">
+<p class="text-gold-400 text-sm sm:text-base tracking-[0.3em] mb-6 font-light reveal" style="transition-delay:0.1s">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+
+<h1 class="font-serif text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight mb-6 reveal" style="transition-delay:0.2s">
+BAITUL QURAN<br>
+<span class="gold-gradient">NIBRAS</span>
+</h1>
+
+<div class="divider-islamic mb-6 reveal" style="transition-delay:0.3s">
+<iconify-icon icon="lucide:sparkles" width="16" class="text-gold-400"></iconify-icon>
+</div>
+
+<p class="text-white/90 text-base sm:text-lg md:text-xl tracking-[0.2em] font-light mb-4 reveal" style="transition-delay:0.35s">
+QURANIC • LEADERSHIP • PROFESIONAL
+</p>
+
+<div class="flex items-center justify-center gap-2 text-white/70 text-sm mb-10 reveal" style="transition-delay:0.4s">
+<iconify-icon icon="lucide:map-pin" width="16" class="text-gold-400"></iconify-icon>
+<span>Kebun Duren Jasinga – Bogor</span>
+</div>
+
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal" style="transition-delay:0.5s">
+<a href="#pendaftaran" class="btn-gold text-maroon-700 font-semibold px-8 py-4 rounded-full text-sm tracking-wide inline-flex items-center gap-2">
+Daftar Sekarang
+<iconify-icon icon="lucide:arrow-right" width="18"></iconify-icon>
+</a>
+<a href="#program" class="border border-white/30 text-white font-medium px-8 py-4 rounded-full text-sm tracking-wide hover:bg-white/10 transition-all inline-flex items-center gap-2">
+<iconify-icon icon="lucide:book-open" width="18"></iconify-icon>
+Lihat Program
+</a>
+</div>
+</div>
+
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/50 reveal" style="transition-delay:0.7s">
+<span class="text-xs tracking-widest uppercase">Scroll</span>
+<div class="w-5 h-8 border border-white/30 rounded-full flex justify-center pt-1.5">
+<div class="w-1 h-2 bg-white/60 rounded-full animate-bounce"></div>
+</div>
+</div>
+</section>
+
+<!-- ===== KEUNGGULAN SECTION ===== -->
+<section class="py-20 sm:py-28 bg-cream-100 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-72 h-72 bg-gold-400/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-72 h-72 bg-maroon-500/5 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl"></div>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+<div class="text-center mb-16">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3 reveal">Keunggulan Kami</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-maroon-800 mb-4 reveal stagger-1">Tiga Pilar Pendidikan</h2>
+<div class="ornament-line mx-auto reveal stagger-2"></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+<div class="card-hover bg-white rounded-2xl p-8 sm:p-10 text-center shadow-lg shadow-maroon-500/5 border border-maroon-100/50 relative overflow-hidden group reveal stagger-1">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-maroon-500 to-gold-400 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+<div class="w-20 h-20 mx-auto mb-6 rounded-2xl maroon-gradient flex items-center justify-center shadow-lg shadow-maroon-500/20">
+<iconify-icon icon="lucide:book-open" width="36" class="text-gold-400"></iconify-icon>
+</div>
+<h3 class="font-serif text-xl sm:text-2xl font-bold text-maroon-800 mb-3">Qur'anic</h3>
+<p class="text-gray-600 text-sm leading-relaxed">Menguasai Al-Qur'an & ilmunya melalui 7 tahapan pola interaksi yang terstruktur dan komprehensif</p>
+</div>
+
+<div class="card-hover bg-white rounded-2xl p-8 sm:p-10 text-center shadow-lg shadow-maroon-500/5 border border-maroon-100/50 relative overflow-hidden group reveal stagger-2">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-maroon-500 to-gold-400 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+<div class="w-20 h-20 mx-auto mb-6 rounded-2xl maroon-gradient flex items-center justify-center shadow-lg shadow-maroon-500/20">
+<iconify-icon icon="lucide:crown" width="36" class="text-gold-400"></iconify-icon>
+</div>
+<h3 class="font-serif text-xl sm:text-2xl font-bold text-maroon-800 mb-3">Leadership</h3>
+<p class="text-gray-600 text-sm leading-relaxed">Pembinaan kepemimpinan untuk mencetak kader-kader pemimpin umat yang berintegritas dan berwawasan</p>
+</div>
+
+<div class="card-hover bg-white rounded-2xl p-8 sm:p-10 text-center shadow-lg shadow-maroon-500/5 border border-maroon-100/50 relative overflow-hidden group reveal stagger-3">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-maroon-500 to-gold-400 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+<div class="w-20 h-20 mx-auto mb-6 rounded-2xl maroon-gradient flex items-center justify-center shadow-lg shadow-maroon-500/20">
+<iconify-icon icon="lucide:briefcase" width="36" class="text-gold-400"></iconify-icon>
+</div>
+<h3 class="font-serif text-xl sm:text-2xl font-bold text-maroon-800 mb-3">Profesional</h3>
+<p class="text-gray-600 text-sm leading-relaxed">Pengembangan karakter profesional untuk mempersiapkan santri menghadapi tantangan zaman modern</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== VISI & MISI SECTION ===== -->
+<section class="py-20 sm:py-28 bg-white relative overflow-hidden">
+<div class="absolute inset-0 opacity-30">
+<div class="absolute top-10 left-10 w-40 h-40 border border-gold-400/20 rounded-full"></div>
+<div class="absolute bottom-10 right-10 w-60 h-60 border border-maroon-500/10 rounded-full"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 border border-maroon-500/5 rounded-full"></div>
+</div>
+
+<div class="max-w-4xl mx-auto px-4 sm:px-6 relative">
+<div class="text-center mb-16 reveal">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3">Visi Kami</p>
+<div class="inline-block bg-cream-100 rounded-2xl px-8 sm:px-12 py-8 sm:py-10 border border-gold-400/20 shadow-lg">
+<iconify-icon icon="lucide:eye" width="32" class="text-gold-400 mb-4 block mx-auto"></iconify-icon>
+<p class="font-serif text-xl sm:text-2xl md:text-3xl font-semibold text-maroon-800 leading-relaxed">
+"Menyiapkan generasi Qur'ani sebagai kader-kader pemimpin umat yang profesional"
+</p>
+</div>
+</div>
+
+<div class="reveal stagger-2">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-8 text-center">Misi Kami</p>
+<div class="space-y-5">
+<div class="flex gap-5 items-start bg-cream-50 rounded-xl p-6 border border-cream-200 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-10 h-10 rounded-full maroon-gradient flex items-center justify-center mt-0.5">
+<span class="text-gold-400 font-bold text-sm">1</span>
+</div>
+<p class="text-gray-700 leading-relaxed">Terwujudnya generasi Qur'ani melalui 7 tahapan pola interaksi dengan Al-Qur'an</p>
+</div>
+<div class="flex gap-5 items-start bg-cream-50 rounded-xl p-6 border border-cream-200 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-10 h-10 rounded-full maroon-gradient flex items-center justify-center mt-0.5">
+<span class="text-gold-400 font-bold text-sm">2</span>
+</div>
+<p class="text-gray-700 leading-relaxed">Terbentuknya sumber daya manusia kompeten yang siap menjadi kader-kader pemimpin umat</p>
+</div>
+<div class="flex gap-5 items-start bg-cream-50 rounded-xl p-6 border border-cream-200 hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-10 h-10 rounded-full maroon-gradient flex items-center justify-center mt-0.5">
+<span class="text-gold-400 font-bold text-sm">3</span>
+</div>
+<p class="text-gray-700 leading-relaxed">Tersedianya sumber daya strategis yang mampu memberdayakan masyarakat secara profesional</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== PROGRAM SECTION ===== -->
+<section id="program" class="py-20 sm:py-28 bg-cream-100 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-maroon-200 to-transparent"></div>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="text-center mb-16">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3 reveal">Program Unggulan</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-maroon-800 mb-4 reveal stagger-1">Program Pendidikan</h2>
+<div class="ornament-line mx-auto reveal stagger-2"></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+<div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-maroon-500/5 border border-maroon-100/50 group reveal stagger-1">
+<div class="h-2 bg-gradient-to-r from-maroon-500 to-gold-400"></div>
+<div class="p-8">
+<div class="flex items-start gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-maroon-50 flex items-center justify-center flex-shrink-0">
+<iconify-icon icon="lucide:graduation-cap" width="24" class="text-maroon-500"></iconify-icon>
+</div>
+<div>
+<h3 class="font-serif text-xl font-bold text-maroon-800">Program Reguler</h3>
+<p class="text-gold-600 text-sm font-medium">SMP & SMA</p>
+</div>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Program pendidikan formal terakreditasi yang mengintegrasikan kurikulum nasional dengan kurikulum pesantren berbasis Al-Qur'an.</p>
+</div>
+</div>
+
+<div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-maroon-500/5 border border-maroon-100/50 group reveal stagger-2">
+<div class="h-2 bg-gradient-to-r from-maroon-500 to-gold-400"></div>
+<div class="p-8">
+<div class="flex items-start gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-maroon-50 flex items-center justify-center flex-shrink-0">
+<iconify-icon icon="lucide:book-marked" width="24" class="text-maroon-500"></iconify-icon>
+</div>
+<div>
+<h3 class="font-serif text-xl font-bold text-maroon-800">Karantina Tahfizh</h3>
+<p class="text-gold-600 text-sm font-medium">30 Juz & Pengasuhan Profesional</p>
+</div>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Program intensif hafalan Al-Qur'an 30 juz dengan pendampingan pengasuhan profesional dan terstruktur.</p>
+</div>
+</div>
+
+<div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-maroon-500/5 border border-maroon-100/50 group reveal stagger-3">
+<div class="h-2 bg-gradient-to-r from-maroon-500 to-gold-400"></div>
+<div class="p-8">
+<div class="flex items-start gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-maroon-50 flex items-center justify-center flex-shrink-0">
+<iconify-icon icon="lucide:scroll-text" width="24" class="text-maroon-500"></iconify-icon>
+</div>
+<div>
+<h3 class="font-serif text-xl font-bold text-maroon-800">Kajian Ilmu Al-Qur'an</h3>
+<p class="text-gold-600 text-sm font-medium">Tafsir & Qira'at Bersanad</p>
+</div>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Pendalaman ilmu tafsir dan qira'at bersanad untuk memahami dan menghayati kandungan Al-Qur'an secara autentik.</p>
+</div>
+</div>
+
+<div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-maroon-500/5 border border-maroon-100/50 group reveal stagger-4">
+<div class="h-2 bg-gradient-to-r from-maroon-500 to-gold-400"></div>
+<div class="p-8">
+<div class="flex items-start gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-maroon-50 flex items-center justify-center flex-shrink-0">
+<iconify-icon icon="lucide:languages" width="24" class="text-maroon-500"></iconify-icon>
+</div>
+<div>
+<h3 class="font-serif text-xl font-bold text-maroon-800">Nahwu Sharaf</h3>
+<p class="text-gold-600 text-sm font-medium">& Kitab Kuning</p>
+</div>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Pembelajaran tata bahasa Arab (Nahwu Sharaf) dan kajian kitab kuning sebagai bekal memahami literatur klasik Islam.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== PENGURUS SECTION ===== -->
+<section class="py-20 sm:py-28 bg-white relative overflow-hidden">
+<div class="absolute inset-0 islamic-pattern"></div>
+<div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+<div class="text-center mb-16">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3 reveal">Pengurus</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-maroon-800 mb-4 reveal stagger-1">Pimpinan Pesantren</h2>
+<div class="ornament-line mx-auto reveal stagger-2"></div>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-12 max-w-3xl mx-auto mb-16">
+<div class="text-center reveal-left">
+<div class="relative inline-block mb-6">
+<div class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden shadow-2xl shadow-maroon-500/15 mx-auto border-4 border-white">
+<img src="https://z-cdn-media.chatglm.cn/files/c87c4a77-3a78-440e-8eaa-79527f4adc1c.jpg?auth_key=1876434958-657f0c2dd9054b11898c9a13e4fb4ae8-0-c85000f3d379dca612a656858cef1508" alt="KH. Dr. Muslih Abdul Karim, MA" class="w-full h-full object-cover object-top">
+</div>
+<div class="absolute -bottom-3 left-1/2 -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-maroon-500 to-gold-400 rounded-full"></div>
+</div>
+<h3 class="font-serif text-xl font-bold text-maroon-800 mb-1">KH. Dr. Muslih Abdul Karim, MA</h3>
+<p class="text-gold-600 text-sm font-semibold tracking-wide">Dewan Pembina</p>
+</div>
+
+<div class="text-center reveal-right">
+<div class="relative inline-block mb-6">
+<div class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden shadow-2xl shadow-maroon-500/15 mx-auto border-4 border-white">
+<img src="https://z-cdn-media.chatglm.cn/files/20dae082-e7a1-48bc-bd98-aac543faa510.jpg?auth_key=1876434958-087feec7ddad413ebaebc350f65b6a81-0-1b265d3c11afe8807426087323f84c00" alt="Ust. Dr. Ade Nurhayat, Lc. MM Al Hafidz" class="w-full h-full object-cover object-top">
+</div>
+<div class="absolute -bottom-3 left-1/2 -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-maroon-500 to-gold-400 rounded-full"></div>
+</div>
+<h3 class="font-serif text-lg sm:text-xl font-bold text-maroon-800 mb-1">Ust. Dr. Ade Nurhayat, Lc. MM</h3>
+<p class="text-gold-600 text-sm font-semibold tracking-wide">Pengasuh Pesantren <span class="text-maroon-500 font-normal">Al Hafidz</span></p>
+</div>
+</div>
+
+<div class="max-w-3xl mx-auto reveal">
+<div class="bg-cream-50 rounded-2xl p-8 sm:p-10 border border-cream-200 shadow-sm">
+<h4 class="font-serif text-lg font-bold text-maroon-800 mb-6 text-center">Tim Pengurus</h4>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:user" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<div>
+<p class="font-semibold text-maroon-800 text-sm">Ust. Hodam Wijaya, MPP.</p>
+<p class="text-gray-500 text-xs">Direktur Pengasuhan</p>
+</div>
+</div>
+<div class="h-px bg-cream-200"></div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:user" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<div>
+<p class="font-semibold text-maroon-800 text-sm">Ust. Abdul Aziz, S.Pd.</p>
+<p class="text-gray-500 text-xs">Pengembangan Bahasa & Ulum Syar'i</p>
+</div>
+</div>
+<div class="h-px bg-cream-200"></div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:users" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<div>
+<p class="font-semibold text-maroon-800 text-sm mb-1">Musyrif Tahfizh</p>
+<div class="space-y-1">
+<p class="text-gray-500 text-xs">• Ust. Arif Qarni Al Hafizh</p>
+<p class="text-gray-500 text-xs">• Ust. Muhamad Ridwan Al Hafizh</p>
+<p class="text-gray-500 text-xs">• Ust. Abdan Zaib, Al Hafizh</p>
+</div>
+</div>
+</div>
+<div class="h-px bg-cream-200"></div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:user" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<div>
+<p class="font-semibold text-maroon-800 text-sm">Ust. Jamil Alfloresy, S.Pd.</p>
+<p class="text-gray-500 text-xs">Bidang Pengasuhan</p>
+</div>
+</div>
+<div class="h-px bg-cream-200"></div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:user" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<div>
+<p class="font-semibold text-maroon-800 text-sm">Ust. Andri Yulian C, MPP.</p>
+<p class="text-gray-500 text-xs">Konseling & Pengembangan Karir</p>
+</div>
+</div>
+<div class="h-px bg-cream-200"></div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:user" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<div>
+<p class="font-semibold text-maroon-800 text-sm">Ust. Jafrian Laowo, S.Pd.</p>
+<p class="text-gray-500 text-xs">Bidang Akademik</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== GALERI SECTION ===== -->
+<section id="galeri" class="py-20 sm:py-28 bg-cream-100 relative overflow-hidden">
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="text-center mb-16">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3 reveal">Galeri</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-maroon-800 mb-4 reveal stagger-1">Kegiatan Pesantren</h2>
+<div class="ornament-line mx-auto reveal stagger-2"></div>
+</div>
+
+<div class="grid grid-cols-2 gap-4 sm:gap-6">
+<!-- Gallery 1: Ceramah -->
+<div class="gallery-item rounded-2xl shadow-lg shadow-maroon-500/10 reveal stagger-1 cursor-pointer">
+<div class="aspect-[4/3] overflow-hidden rounded-2xl">
+<img src="https://z-cdn-media.chatglm.cn/files/0b01aa2c-5610-43e1-8b19-ff078e339564.jpg?auth_key=1876434958-2e014878f48f4c26b7f3d5283f423db8-0-5e082164f16b704176b065e1cda5efcb" alt="Ceramah & Pengajian" class="w-full h-full object-cover">
+</div>
+<div class="gallery-caption rounded-b-2xl">
+<div class="flex items-center gap-2 mb-1">
+<iconify-icon icon="lucide:mic" width="16" class="text-gold-400"></iconify-icon>
+<span class="text-white/60 text-xs uppercase tracking-wider font-medium">Pengajian</span>
+</div>
+<h4 class="font-serif text-lg sm:text-xl font-bold">Ceramah & Pengajian</h4>
+<p class="text-white/70 text-xs sm:text-sm mt-1">Sesi tausiyah dan penguatan nilai-nilai keislaman oleh pengasuh pesantren</p>
+</div>
+</div>
+
+<!-- Gallery 2: Halaqah Tahfizh -->
+<div class="gallery-item rounded-2xl shadow-lg shadow-maroon-500/10 reveal stagger-2 cursor-pointer">
+<div class="aspect-[4/3] overflow-hidden rounded-2xl">
+<img src="https://z-cdn-media.chatglm.cn/files/e5d5946e-63ff-461c-9c52-4f537b119867.jpg?auth_key=1876434958-e76547b3d1574ce9b73916203d8adee4-0-9dd0ea684f95095acd2b454a1affb4f9" alt="Halaqah Tahfizh" class="w-full h-full object-cover">
+</div>
+<div class="gallery-caption rounded-b-2xl">
+<div class="flex items-center gap-2 mb-1">
+<iconify-icon icon="lucide:book-open" width="16" class="text-gold-400"></iconify-icon>
+<span class="text-white/60 text-xs uppercase tracking-wider font-medium">Tahfizh</span>
+</div>
+<h4 class="font-serif text-lg sm:text-xl font-bold">Halaqah Tahfizh Al-Qur'an</h4>
+<p class="text-white/70 text-xs sm:text-sm mt-1">Setoran hafalan dan muraja'ah Al-Qur'an bersama musyrif hafizh</p>
+</div>
+</div>
+
+<!-- Gallery 3: Pembinaan Kepemimpinan -->
+<div class="gallery-item rounded-2xl shadow-lg shadow-maroon-500/10 reveal stagger-3 cursor-pointer">
+<div class="aspect-[4/3] overflow-hidden rounded-2xl">
+<img src="https://z-cdn-media.chatglm.cn/files/63fbc8ed-bcc3-480d-9dd3-01417c6d34ed.jpg?auth_key=1876434958-8671bc4ea8ac46ed8927b8f801b97752-0-58e7589003c8db61a8879e1b7123b33d" alt="Pembinaan Kepemimpinan" class="w-full h-full object-cover">
+</div>
+<div class="gallery-caption rounded-b-2xl">
+<div class="flex items-center gap-2 mb-1">
+<iconify-icon icon="lucide:crown" width="16" class="text-gold-400"></iconify-icon>
+<span class="text-white/60 text-xs uppercase tracking-wider font-medium">Leadership</span>
+</div>
+<h4 class="font-serif text-lg sm:text-xl font-bold">Pembinaan Kepemimpinan</h4>
+<p class="text-white/70 text-xs sm:text-sm mt-1">Latihan kepemimpinan untuk membentuk karakter pemimpin umat</p>
+</div>
+</div>
+
+<!-- Gallery 4: Pembelajaran Kitab Kuning -->
+<div class="gallery-item rounded-2xl shadow-lg shadow-maroon-500/10 reveal stagger-4 cursor-pointer">
+<div class="aspect-[4/3] overflow-hidden rounded-2xl">
+<img src="https://z-cdn-media.chatglm.cn/files/c954131c-22c6-4d09-a31b-90040da6be13.jpg?auth_key=1876434958-8ecc385400a1466796ceac501dcf289d-0-685480c099e2262513d1c7c7c9a41b9c" alt="Pembelajaran Kitab Kuning" class="w-full h-full object-cover">
+</div>
+<div class="gallery-caption rounded-b-2xl">
+<div class="flex items-center gap-2 mb-1">
+<iconify-icon icon="lucide:languages" width="16" class="text-gold-400"></iconify-icon>
+<span class="text-white/60 text-xs uppercase tracking-wider font-medium">Akademik</span>
+</div>
+<h4 class="font-serif text-lg sm:text-xl font-bold">Pembelajaran Kitab Kuning</h4>
+<p class="text-white/70 text-xs sm:text-sm mt-1">Kajian Nahwu Sharaf dan kitab kuning klasik secara intensif</p>
+</div>
+</div>
+</div>
+
+<div class="text-center mt-10 reveal">
+<a href="https://www.instagram.com/baitul_quran_bogor?igsh=MXhqeGs5MjljMmVhdw==" target="_blank" rel="noopener" class="inline-flex items-center gap-3 bg-gradient-to-r from-purple-600 via-pink-500 to-orange-400 text-white font-semibold px-8 py-4 rounded-full hover:shadow-lg hover:shadow-pink-500/25 transition-all hover:-translate-y-0.5">
+<iconify-icon icon="lucide:instagram" width="22"></iconify-icon>
+Lihat Kegiatan Lainnya
+</a>
+</div>
+</div>
+</section>
+
+<!-- ===== PENDAFTARAN SECTION ===== -->
+<section id="pendaftaran" class="relative py-20 sm:py-28 overflow-hidden">
+<div class="absolute inset-0 maroon-gradient"></div>
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-0 right-0 w-96 h-96 border border-gold-400/30 rounded-full -translate-y-1/2 translate-x-1/3"></div>
+<div class="absolute bottom-0 left-0 w-72 h-72 border border-gold-400/20 rounded-full translate-y-1/2 -translate-x-1/3"></div>
+</div>
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent"></div>
+
+<div class="max-w-3xl mx-auto px-4 sm:px-6 text-center relative">
+<p class="text-gold-400 text-xs tracking-[0.3em] uppercase font-semibold mb-3 reveal">Pendaftaran Santri Baru</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 reveal stagger-1">Tahun Ajaran 2026/2027</h2>
+
+<div class="divider-islamic mb-8 reveal stagger-2">
+<iconify-icon icon="lucide:calendar" width="16" class="text-gold-400"></iconify-icon>
+</div>
+
+<p class="text-white/80 text-lg sm:text-xl mb-10 reveal stagger-2">
+01 Oktober 2025 – 05 Mei 2026
+</p>
+
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10 reveal stagger-3">
+<a href="https://wa.me/6282260090700" target="_blank" rel="noopener" class="btn-gold text-maroon-700 font-semibold px-8 py-4 rounded-full text-sm tracking-wide inline-flex items-center gap-2">
+<iconify-icon icon="lucide:message-circle" width="20"></iconify-icon>
+Daftar via WhatsApp
+</a>
+<a href="https://s.id/PendaftaranBQN" target="_blank" rel="noopener" class="border-2 border-gold-400/50 text-gold-400 font-semibold px-8 py-4 rounded-full text-sm tracking-wide hover:bg-gold-400/10 transition-all inline-flex items-center gap-2">
+<iconify-icon icon="lucide:file-text" width="20"></iconify-icon>
+Formulir Online
+</a>
+</div>
+
+<div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 sm:p-8 border border-white/10 reveal stagger-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex items-center justify-center gap-3">
+<iconify-icon icon="lucide:phone" width="18" class="text-gold-400"></iconify-icon>
+<div class="text-left">
+<p class="text-white/50 text-xs mb-0.5">Telepon / WhatsApp</p>
+<p class="text-white font-medium text-sm">0822-600-90-700</p>
+<p class="text-white font-medium text-sm">0822-3578-4324</p>
+</div>
+</div>
+<div class="flex items-center justify-center gap-3">
+<iconify-icon icon="lucide:map-pin" width="18" class="text-gold-400"></iconify-icon>
+<div class="text-left">
+<p class="text-white/50 text-xs mb-0.5">Alamat</p>
+<p class="text-white font-medium text-sm">Kebon Duren Jasinga, Bogor</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== DONASI SECTION ===== -->
+<section id="donasi" class="py-20 sm:py-28 bg-cream-100 relative overflow-hidden">
+<div class="max-w-4xl mx-auto px-4 sm:px-6">
+<div class="bg-white rounded-3xl overflow-hidden shadow-xl shadow-maroon-500/5 border border-maroon-100/50 reveal-scale">
+<div class="grid grid-cols-1 md:grid-cols-2">
+<div class="p-8 sm:p-10 md:p-12">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3">Donasi</p>
+<h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-800 mb-4">Dukung Dakwah & Pendidikan</h2>
+<p class="text-gray-600 text-sm leading-relaxed mb-8">Partisipasi Anda sangat berarti bagi kemajuan pesantren dan pencetak generasi Qur'ani.</p>
+
+<div class="bg-cream-50 rounded-xl p-6 border border-cream-200 mb-6">
+<p class="text-xs text-gray-500 mb-2 font-medium tracking-wide uppercase">Bank Syariah Indonesia</p>
+<p class="text-2xl sm:text-3xl font-bold text-maroon-800 tracking-wider counter">600 656 504</p>
+<p class="text-sm text-gray-500 mt-1">a.n. Baitul Quran Nibras</p>
+</div>
+
+<div class="flex items-start gap-3 text-sm text-gray-600">
+<iconify-icon icon="lucide:info" width="18" class="text-gold-500 mt-0.5 flex-shrink-0"></iconify-icon>
+<p>Konfirmasi donasi ke <strong class="text-maroon-700">0822-3578-4324</strong></p>
+</div>
+</div>
+
+<div class="maroon-gradient p-8 sm:p-10 md:p-12 flex flex-col items-center justify-center text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-40 h-40 border border-gold-400/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-32 h-32 border border-gold-400/10 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+
+<div class="relative">
+<iconify-icon icon="lucide:heart-handshake" width="56" class="text-gold-400 mb-6"></iconify-icon>
+<h3 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">Jazakumullahu Khairan</h3>
+<p class="text-white/70 text-sm mb-8 max-w-xs">Semoga Allah membalas kebaikan Anda dengan berlipat ganda</p>
+<a href="https://wa.me/6282235784324" target="_blank" rel="noopener" class="btn-gold text-maroon-700 font-semibold px-8 py-4 rounded-full text-sm tracking-wide inline-flex items-center gap-2">
+<iconify-icon icon="lucide:message-circle" width="20"></iconify-icon>
+Konfirmasi Donasi
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== INFO SECTION ===== -->
+<section class="py-20 sm:py-28 bg-white relative overflow-hidden">
+<div class="absolute inset-0 islamic-pattern"></div>
+<div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
+<div class="text-center mb-16">
+<p class="text-maroon-500 text-xs tracking-[0.3em] uppercase font-semibold mb-3 reveal">Informasi Lengkap</p>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-maroon-800 mb-4 reveal stagger-1">Mengapa Memilih BQN?</h2>
+<div class="ornament-line mx-auto reveal stagger-2"></div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12">
+<div class="reveal-left">
+<h3 class="font-serif text-xl font-bold text-maroon-800 mb-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg maroon-gradient flex items-center justify-center">
+<iconify-icon icon="lucide:star" width="20" class="text-gold-400"></iconify-icon>
+</div>
+Keunggulan
+</h3>
+<div class="space-y-4">
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Hafizh 30 Juz, dan menguasai ilmu-ilmu Al-Quran</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Pembekalan Bahasa Arab & Inggris</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Pengkajian Kitab Kuning</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Mendapatkan ijazah formal SMP & SMA</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Memperhatikan pendidikan akhlak dalam proses keseharian santri</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Praktek langsung nilai-nilai Islam dalam kehidupan bermasyarakat</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Dibimbing oleh Para Ahli di bidangnya</p>
+</div>
+<div class="flex items-start gap-3 group">
+<div class="w-6 h-6 rounded-full bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5 group-hover:bg-gold-400/20 transition-colors">
+<iconify-icon icon="lucide:check" width="14" class="text-gold-500"></iconify-icon>
+</div>
+<p class="text-gray-700 text-sm leading-relaxed">Tersedia Beasiswa untuk Yatim & Dhuafa</p>
+</div>
+</div>
+
+<div class="mt-8 bg-cream-50 rounded-xl p-5 border border-cream-200 flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl maroon-gradient flex items-center justify-center flex-shrink-0">
+<iconify-icon icon="lucide:file-text" width="22" class="text-gold-400"></iconify-icon>
+</div>
+<div>
+<p class="text-xs text-gray-500 mb-0.5">Formulir Pendaftaran</p>
+<a href="https://s.id/PendaftaranBQN" target="_blank" rel="noopener" class="text-maroon-600 font-semibold text-sm hover:text-maroon-800 transition-colors inline-flex items-center gap-1">
+s.id/PendaftaranBQN
+<iconify-icon icon="lucide:external-link" width="14"></iconify-icon>
+</a>
+</div>
+</div>
+</div>
+
+<div class="reveal-right">
+<h3 class="font-serif text-xl font-bold text-maroon-800 mb-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg maroon-gradient flex items-center justify-center">
+<iconify-icon icon="lucide:award" width="20" class="text-gold-400"></iconify-icon>
+</div>
+Profil Lulusan
+</h3>
+
+<div class="space-y-6">
+<div class="bg-cream-50 rounded-2xl p-6 border border-cream-200 hover:shadow-lg hover:shadow-maroon-500/5 transition-all group">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-maroon-500 flex items-center justify-center shadow-lg shadow-maroon-500/20 group-hover:scale-110 transition-transform">
+<iconify-icon icon="lucide:book-open" width="24" class="text-gold-400"></iconify-icon>
+</div>
+<h4 class="font-serif text-xl font-bold text-maroon-800">Qur'anic</h4>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Lulusan yang menguasai Al-Qur'an secara utuh, memahami ilmu-ilmunya, dan menjadikan Al-Qur'an sebagai pedoman hidup.</p>
+</div>
+
+<div class="bg-cream-50 rounded-2xl p-6 border border-cream-200 hover:shadow-lg hover:shadow-maroon-500/5 transition-all group">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-maroon-500 flex items-center justify-center shadow-lg shadow-maroon-500/20 group-hover:scale-110 transition-transform">
+<iconify-icon icon="lucide:crown" width="24" class="text-gold-400"></iconify-icon>
+</div>
+<h4 class="font-serif text-xl font-bold text-maroon-800">Leadership</h4>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Lulusan yang memiliki kapasitas kepemimpinan, mampu mempengaruhi positif, dan siap menjadi kader pemimpin umat.</p>
+</div>
+
+<div class="bg-cream-50 rounded-2xl p-6 border border-cream-200 hover:shadow-lg hover:shadow-maroon-500/5 transition-all group">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 rounded-xl bg-maroon-500 flex items-center justify-center shadow-lg shadow-maroon-500/20 group-hover:scale-110 transition-transform">
+<iconify-icon icon="lucide:briefcase" width="24" class="text-gold-400"></iconify-icon>
+</div>
+<h4 class="font-serif text-xl font-bold text-maroon-800">Professional</h4>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">Lulusan yang memiliki kompetensi profesional, berdaya saing tinggi, dan mampu memberdayakan masyarakat.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="relative overflow-hidden">
+<div class="maroon-gradient pt-16 pb-8">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent"></div>
+
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+<div>
+<img src="https://z-cdn-media.chatglm.cn/files/291fd255-0b3c-4981-bacb-d63309cd5e68.png?auth_key=1876494518-54b6c94615f74dbbbdc2e4f316f10305-0-1ec82416bf8acca4b423e61882ad5341" alt="Logo BQN" class="h-20 w-auto mb-4 brightness-200">
+<p class="text-white/60 text-sm leading-relaxed">Pesantren yang menyiapkan generasi Qur'ani sebagai kader-kader pemimpin umat yang profesional.</p>
+</div>
+
+<div>
+<h4 class="text-gold-400 font-semibold text-sm tracking-wide uppercase mb-4">Tautan</h4>
+<div class="space-y-2">
+<a href="#home" class="block text-white/60 hover:text-white text-sm transition-colors">Home</a>
+<a href="#program" class="block text-white/60 hover:text-white text-sm transition-colors">Program</a>
+<a href="#galeri" class="block text-white/60 hover:text-white text-sm transition-colors">Galeri</a>
+<a href="#pendaftaran" class="block text-white/60 hover:text-white text-sm transition-colors">Pendaftaran</a>
+<a href="#donasi" class="block text-white/60 hover:text-white text-sm transition-colors">Donasi</a>
+<a href="https://s.id/PendaftaranBQN" target="_blank" class="block text-white/60 hover:text-white text-sm transition-colors">Formulir Online</a>
+</div>
+</div>
+
+<div>
+<h4 class="text-gold-400 font-semibold text-sm tracking-wide uppercase mb-4">Kontak</h4>
+<div class="space-y-3">
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:map-pin" width="16" class="text-gold-400 mt-0.5 flex-shrink-0"></iconify-icon>
+<p class="text-white/60 text-sm">Kebon Duren Jasinga, Bogor</p>
+</div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:phone" width="16" class="text-gold-400 mt-0.5 flex-shrink-0"></iconify-icon>
+<div class="text-white/60 text-sm">
+<p>0822-600-90-700</p>
+<p>0822-3578-4324</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<iconify-icon icon="lucide:instagram" width="16" class="text-gold-400 mt-0.5 flex-shrink-0"></iconify-icon>
+<a href="https://www.instagram.com/baitul_quran_bogor" target="_blank" class="text-white/60 hover:text-white text-sm transition-colors">@baitul_quran_bogor</a>
+</div>
+</div>
+</div>
+</div>
+
+<div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-white/40 text-xs">&copy; 2025 Baitul Quran Nibras. All rights reserved.</p>
+<div class="flex items-center gap-2">
+<span class="text-white/40 text-xs">Qur'anic • Leadership • Professional</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+
+<!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+<a href="https://wa.me/6282260090700" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg pulse-wa hover:bg-green-600 transition-colors" aria-label="WhatsApp">
+<iconify-icon icon="lucide:message-circle" width="26" class="text-white"></iconify-icon>
+</a>
+
+<!-- ===== BACK TO TOP BUTTON ===== -->
+<button id="back-to-top" class="fixed bottom-6 left-6 z-50 w-12 h-12 bg-maroon-500 rounded-full flex items-center justify-center shadow-lg text-white opacity-0 translate-y-4 transition-all duration-300 hover:bg-maroon-600" aria-label="Back to top" style="pointer-events: none;">
+<iconify-icon icon="lucide:chevron-up" width="24"></iconify-icon>
+</button>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// ===== Scroll Reveal =====
+const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+const revealObserver = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('active');
+}
+});
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+revealElements.forEach(el => revealObserver.observe(el));
+
+// ===== Navbar Scroll Effect =====
+const navbar = document.getElementById('navbar');
+const navLinks = document.querySelectorAll('.nav-link');
+const navDivider = document.getElementById('nav-divider');
+const menuToggle = document.getElementById('menu-toggle');
+const backToTop = document.getElementById('back-to-top');
+
+window.addEventListener('scroll', () => {
+const scrollY = window.scrollY;
+
+if (scrollY > 80) {
+navbar.classList.add('nav-scrolled');
+navLinks.forEach(link => {
+link.classList.remove('text-white');
+link.classList.add('text-maroon-700');
+});
+if (menuToggle) {
+menuToggle.classList.remove('text-white');
+menuToggle.classList.add('text-maroon-700');
+}
+if (navDivider) {
+navDivider.classList.remove('bg-white/30');
+navDivider.classList.add('bg-maroon-200');
+}
+} else {
+navbar.classList.remove('nav-scrolled');
+navLinks.forEach(link => {
+link.classList.remove('text-maroon-700');
+link.classList.add('text-white');
+});
+if (menuToggle) {
+menuToggle.classList.remove('text-maroon-700');
+menuToggle.classList.add('text-white');
+}
+if (navDivider) {
+navDivider.classList.remove('bg-maroon-200');
+navDivider.classList.add('bg-white/30');
+}
+}
+
+// Back to top
+if (scrollY > 600) {
+backToTop.style.opacity = '1';
+backToTop.style.transform = 'translateY(0)';
+backToTop.style.pointerEvents = 'auto';
+} else {
+backToTop.style.opacity = '0';
+backToTop.style.transform = 'translateY(1rem)';
+backToTop.style.pointerEvents = 'none';
+}
+});
+
+backToTop.addEventListener('click', () => {
+window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// ===== Mobile Menu =====
+const mobileMenu = document.getElementById('mobile-menu');
+const menuOverlay = document.getElementById('menu-overlay');
+const menuCloseBtn = document.getElementById('menu-close');
+const mobileLinks = document.querySelectorAll('.mobile-link');
+
+function openMenu() {
+mobileMenu.classList.add('open');
+menuOverlay.classList.remove('hidden');
+setTimeout(() => menuOverlay.style.opacity = '1', 10);
+document.body.style.overflow = 'hidden';
+}
+
+function closeMenu() {
+mobileMenu.classList.remove('open');
+menuOverlay.style.opacity = '0';
+setTimeout(() => menuOverlay.classList.add('hidden'), 300);
+document.body.style.overflow = '';
+}
+
+menuToggle.addEventListener('click', openMenu);
+menuCloseBtn.addEventListener('click', closeMenu);
+menuOverlay.addEventListener('click', closeMenu);
+mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+// ===== Smooth Scroll for anchor links =====
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+const href = this.getAttribute('href');
+if (href === '#') return;
+e.preventDefault();
+const target = document.querySelector(href);
+if (target) {
+const offset = 120;
+const top = target.getBoundingClientRect().top + window.scrollY - offset;
+window.scrollTo({ top, behavior: 'smooth' });
+}
+});
+});
+
+// ===== Active nav link highlight =====
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+let current = '';
+sections.forEach(section => {
+const sectionTop = section.offsetTop - 140;
+if (window.scrollY >= sectionTop) {
+current = section.getAttribute('id');
+}
+});
+navLinks.forEach(link => {
+link.classList.remove('!text-gold-500');
+if (link.getAttribute('href') === `#${current}`) {
+link.classList.add('!text-gold-500');
+}
+});
+});
+</script>
+</body>
+</html>
